@@ -148,13 +148,14 @@ progress{appearance:none;width:62px;height:3px;border:0;background:#3a3637}progr
 .hud button{height:32px;padding:0 11px;border-radius:6px;color:var(--ink);position:relative}.hud button::after{content:"";position:absolute;inset:-6px 0}.hud button:hover{background:#2a2728}#tour{border-left:0}#tour[aria-pressed=true]{background:var(--blue);color:#fff;font-weight:600}
 
 /* This page's own parts */
-#toolkit,.built{scroll-margin-top:64px}.four .shot{position:relative}.four .shot::after{content:"Illustration";position:absolute;right:8px;bottom:6px;font-size:11px;color:#b9b2af;background:#0b0a0acc;padding:1px 6px}
+#toolkit,.built,#team{scroll-margin-top:64px}.four .shot{position:relative}.four .shot::after{content:"Illustration";position:absolute;right:8px;bottom:6px;font-size:11px;color:#b9b2af;background:#0b0a0acc;padding:1px 6px}
 .bar nav{gap:34px}.facts.four{bottom:104px}.four dl>div{min-height:66px;grid-template-columns:142px 1fr}.four dd{font-size:44px}.four .motto{margin-bottom:12px}
 .cards.four{grid-template-columns:repeat(4,1fr);gap:24px}.cards.four h3{align-self:start;line-height:1.25;font-size:18px;min-height:2.5em;margin:6px 0}.note{margin-top:34px}
 .kit{padding-top:24px}.kit .stack{margin-top:0}.stack h2{display:inline}.kits{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 28px;margin-top:30px;padding-top:28px;border-top:1px solid var(--line)}.kits ul{margin-bottom:0}.chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}.chips li{border:1px solid #3a3637;padding:5px 12px;font-size:14px}
 .acc small{padding-right:12px}.acc ul{margin:0 44px 22px 200px;color:var(--dim)}.acc ul li{position:relative;padding-left:20px;margin-bottom:8px;line-height:1.55;font-size:16px}.acc ul li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border:1.5px solid var(--red);border-radius:50%}
 .trail aside>p:not(.cap){margin-top:20px;color:var(--dim)}.nums li{border-bottom:1px solid var(--line)}.nums li div{display:grid;grid-template-columns:112px 1fr;align-items:center;padding:11px 0}.nums b{grid-row:1/3;font:400 27px/1.2 Anton,sans-serif!important;color:var(--coral);padding:0!important}
 .built{padding-top:40px}.caps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px;border-top:1px solid var(--line)}.caps li{padding:28px 32px 0 0}.caps li+li{border-left:1px solid var(--line);padding-left:32px}.caps h3{font-weight:600;font-size:22px;letter-spacing:-.03em;margin:10px 0}.caps p{color:var(--dim);font-size:16px}
+.team .caps{margin:0 0 72px;border:0}.teams{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:20px;padding-top:32px;border-top:1px solid var(--line)}.teams dd{font:400 64px/1.2 Anton,sans-serif;color:var(--coral);width:fit-content}.teams dt{font-size:17px;margin-top:6px;width:fit-content}
 .pubs li{padding:8px 0;border-bottom:1px solid var(--line)}.pubs strong{display:block;font-weight:600;font-size:15px;line-height:1.4;width:fit-content}.pubs small{display:block;color:var(--dim);font-size:14px;width:fit-content}.trio blockquote p{font-size:25px}
 .ways button.go{min-height:44px;padding-left:16px}
 
@@ -189,7 +190,7 @@ html:not(.js) dialog{display:block;position:static;max-height:none;margin:24px a
   .cmp .panel{font-size:2.130cqw;aspect-ratio:.92;grid-template-columns:1fr!important}.cmp .panel>aside:not(.side){display:none}.cmp .side,.lab.r{display:none}.cmp .chat{border:0}.cmp .chat p{font-size:1.750em}.cmp .b2{top:15em}.cmp .hand{font-size:2.6em!important;top:13em}
   .trio>div,.trio>div+div{padding:30px 0;border-left:0}.trio>div+div{border-top:1px solid var(--line)}
   .acc summary{grid-template-columns:1fr 34px}.acc summary>*{grid-column:1!important;grid-row:auto!important}.acc details>p{margin:0 34px 22px 0}.trail aside{margin:48px 0 0;padding:0;border:0}
-  .cards.four,.kits,.caps{grid-template-columns:1fr}dialog .x{margin-right:-16px}.cards.four{gap:34px}.cards.four h3{min-height:0}.facts.four{margin-top:40px}.kit{padding-top:24px}.acc ul{margin:0 10px 22px 0}.caps{margin-top:48px}.caps li,.caps li+li{padding:26px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .cards.four,.kits,.caps{grid-template-columns:1fr}dialog .x{margin-right:-16px}.cards.four{gap:34px}.cards.four h3{min-height:0}.facts.four{margin-top:40px}.four dl>div{grid-template-columns:160px 1fr}.kit{padding-top:24px}.acc ul{margin:0 10px 22px 0}.caps{margin-top:48px}.team .caps{margin-bottom:56px}.teams{grid-template-columns:1fr 1fr;gap:36px 24px}.teams dd{font-size:52px}.caps li,.caps li+li{padding:26px 0;border-left:0;border-bottom:1px solid var(--line)}
   .ways{margin-top:44px}.replay{width:min(100%,333px);margin:20px auto 0}
   .end-f{grid-template-columns:1fr auto;gap:14px}.end-f .cap{grid-column:1/-1;grid-row:2}
   .hud progress,#speed{display:none}.hud{gap:10px;padding:0 10px}

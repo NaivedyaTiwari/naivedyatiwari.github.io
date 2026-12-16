@@ -48,7 +48,7 @@ $$('dialog').forEach(d => {
 });
 if (/^#c\d$/.test(location.hash)) openCase(location.hash);
 $('#copy').onclick = async e => { try { await navigator.clipboard.writeText('naivedya22@gmail.com'); e.target.textContent = 'Copied'; } catch { e.target.textContent = 'Select it'; } };
-const nav = $$('.bar nav a'), marks = nav.map(a => $(a.hash));
+const nav = $$('.bar nav a'), marks = nav.map(a => $(a.dataset.from || a.hash));
 const where = () => { const i = marks.findLastIndex(m => m.getBoundingClientRect().top < innerHeight * .45); nav.forEach((a, k) => a.classList.toggle('at', k === i)); };
 addEventListener('scroll', where, { passive: true }); where();
 
@@ -67,7 +67,7 @@ function glide(to, ms = 900) {
 // ---------- The cursors ----------
 // Each layer waits hidden. A free cursor drags out its box (with a size label), then types, pastes or copies the real thing into it.
 const cv = $('#agents'), cx = cv.getContext('2d'), COLORS = ['#9ff0d0', '#f7a8d8', '#ffe08a', '#c3b4ff', '#9fd4ff', '#d9f27e', '#ffc09f'];
-const layers = $$('[data-b]'), sections = $$('main > section'), CREW = [18, 22, 22, 24, 24, 26, 28, 29]; // cursors at work, by section
+const layers = $$('[data-b]'), sections = $$('main > section'), CREW = [18, 22, 22, 24, 24, 26, 26, 28, 29]; // cursors at work, by section
 const LOGO = new Path2D('M8 25V7h5l6 10V7h5v18h-5l-6-10v10z');
 let W, H, small, pending = [], agents = [], ghosts = [], guides = [], mouse = { x: -999, y: -999 }, intro, born, doneAt, speed = 1, last = 0, scan = 0;
 
@@ -243,7 +243,7 @@ async function tour() {
   $('#tour').ariaPressed = true; $('#tour').textContent = 'On tour';
   const filterDemo = async () => { for (const i of [1, 0]) { if (!on()) return; pick(tabs[i]); await hold(900); } };
   const slideDemo = async () => { const path = [42, 12, 84, 42]; for (let s = 1; s < 4; s++) for (let k = 0; k <= 1; k += .02) { if (!on()) return; slide(path[s - 1] + (path[s] - path[s - 1]) * k * k * (3 - 2 * k)); await hold(16); } };
-  const stops = [[() => 0], [() => topOf('#work'), filterDemo], [() => topOf('#toolkit')], [() => topOf('#autonomous'), slideDemo], [() => topOf('.built')], [() => topOf('.caps') - H * .4], [() => topOf('#background') + (small ? 0 : 70)], [() => topOf('.trio') - 80], [() => topOf('#experience')], [() => topOf('#contact')], [() => root.scrollHeight]];
+  const stops = [[() => 0], [() => topOf('#work'), filterDemo], [() => topOf('#toolkit')], [() => topOf('#autonomous'), slideDemo], [() => topOf('.built')], [() => topOf('.caps') - H * .4], [() => topOf('#background') + (small ? 0 : 70)], [() => topOf('.trio') - 80], [() => topOf('#team')], [() => topOf('#experience')], [() => topOf('#contact')], [() => root.scrollHeight]];
   for (const [y, act] of stops) {
     if (!on()) return;
     await glide(y(), 1000 / speed); await quiet(id); await hold(700); if (on()) await act?.();

@@ -14,7 +14,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7'/><path fill='%23f1281f' d='M8 25V7h5l6 10V7h5v18h-5l-6-10v10z'/></svg>">
 <link rel="preload" as="font" type="font/woff2" href="fonts/anton.woff2" crossorigin>
 <link rel="preload" as="image" href="portrait.webp">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('build')</script>
 <!-- data-b marks a layer the cursors build: t = text typed in, b = box, i = image, c = copy of the first item in its list -->
 </head>
@@ -37,7 +37,7 @@
 
 <header class="bar">
   <a class="brand" href="#top" aria-label="Naivedya, back to top"><svg data-b="b"><use href="#i-n"/></svg><span data-b="t">NAIVEDYA<i>.</i></span></a>
-  <nav aria-label="Main"><a href="#work" data-b="t">Work</a><a href="#toolkit" data-b="t">Toolkit</a><a href="#autonomous" data-b="t">Worker</a><a href="#background" data-b="t">Background</a><a href="#experience" data-b="t">Experience</a><a href="#contact" data-b="t">Contact</a></nav>
+  <nav aria-label="Main"><a href="#work" data-b="t">Work</a><a href="#toolkit" data-b="t">Toolkit</a><a href="#autonomous" data-b="t">Worker</a><a href="#background" data-b="t">Background</a><a href="#experience" data-from="#team" data-b="t">Experience</a><a href="#contact" data-b="t">Contact</a></nav>
   <a class="talk" href="#contact" data-b="t">Let's talk <svg class="ic red"><use href="#i-up"/></svg></a>
 </header>
 
@@ -60,7 +60,7 @@
     <p class="motto"><span class="ring" data-b="b"><svg class="ic"><use href="#i-star"/></svg></span><span data-b="t">Agree what “correct” is.<br>Then measure it.</span></p>
     <dl>
       <div><dd data-b="t">5 yrs</dd><dt class="cap" data-b="t">Engineering, data<br>and product</dt></div>
-      <div data-b="c"><dd>2,500+</dd><dt class="cap">Users on the<br>platform I owned</dt></div>
+      <div data-b="c"><dd>10,000+</dd><dt class="cap">Paid users on the<br>platform I owned</dt></div>
       <div data-b="c"><dd>10</dd><dt class="cap">People in the QA<br>function I led</dt></div>
       <div data-b="c"><dd>7</dd><dt class="cap">SaaS integrations<br>delivered</dt></div>
     </dl>
@@ -173,7 +173,7 @@
 <section class="wrap" id="background">
   <p class="cap dim" data-b="t">02 / Background</p>
   <div class="head top"><h2 class="tall" data-b="t">“Correct” is a<br><span class="red">judgment call.</span></h2>
-  <p class="lead" data-b="t">For the last year and a half I owned product for an agentic AI platform used by 2,500+ people, where the real job was deciding what good looked like and then proving whether we had it. Before product, two years as a software engineer building data pipelines, which is still how I prefer to answer a question: query it myself.</p></div>
+  <p class="lead" data-b="t">For the last year and a half I owned product for an agentic AI platform used by 10,000+ paid users, where the real job was deciding what good looked like and then proving whether we had it. Before product, two years as a software engineer building data pipelines, which is still how I prefer to answer a question: query it myself.</p></div>
   <div class="trio">
     <div>
       <h3 data-b="t">Education &amp; publications</h3>
@@ -200,13 +200,31 @@
   </div>
 </section>
 
+<!-- TEAM -->
+<section class="wrap team" id="team">
+  <p class="cap dim" data-b="t">My role at Jeeva AI</p>
+  <div class="head"><h2 class="wide" data-b="t">One product. Every team<i>.</i></h2></div>
+  <ul class="caps">
+    <li><h3 data-b="t">Reported to the CEO</h3><p data-b="t">In direct contact with the CEO and the company’s stakeholders.</p></li>
+    <li data-b="c"><h3>Scrum Master too</h3><p>Ran the calls, projects and tickets for every feature.</p></li>
+    <li data-b="c"><h3>Led the QA team</h3><p>10 people, alongside owning the product.</p></li>
+  </ul>
+  <p class="cap dim" data-b="t">Worked across</p>
+  <dl class="teams">
+    <div><dd data-b="t">40+</dd><dt data-b="t">Engineers</dt></div>
+    <div data-b="c"><dd>32</dd><dt>Marketing</dt></div>
+    <div data-b="c"><dd>12</dd><dt>Sales</dt></div>
+    <div data-b="c"><dd>10+</dd><dt>Customer experience</dt></div>
+  </dl>
+</section>
+
 <!-- EXPERIENCE -->
 <section class="wrap" id="experience">
   <p class="cap dim" data-b="t">03 / Experience</p>
   <div class="head"><h2 class="wide" data-b="t">Engineer first. Product since<i>.</i></h2><span class="cap" data-b="t">2019 – 2026</span></div>
   <div class="trail">
     <div class="acc">
-      <details open name="jobs"><summary><span data-b="t">Jun 2025 &ndash; Sep 2026</span><strong data-b="t">Product Manager</strong><small data-b="t">Jeeva AI &middot; Pune, India (HQ San Francisco)</small></summary><ul><li data-b="t">Owned product for a B2B SaaS agentic AI platform serving 2,500+ users across 10+ stakeholder teams.</li><li data-b="t">Identified the opportunity for new AI capability, made the case to the CEO, and took an AI notetaker and AI inbox from requirement through build to launch.</li><li data-b="t">Ran product-led growth across onboarding, pricing, credits and referrals, using controlled A/B tests to decide what shipped.</li><li data-b="t">Scoped and delivered integrations across seven third-party platforms including Salesforce, HubSpot, Zoho, Airtable and Notion.</li><li data-b="t">Led a 10-person QA function alongside product ownership, after being promoted from QA Engineer in the first month.</li><li data-b="t">Operated SOC 2 change and access controls: production approval gates, change records, access reviews and release evidence.</li></ul></details>
+      <details open name="jobs"><summary><span data-b="t">Jun 2025 &ndash; Sep 2026</span><strong data-b="t">Product Manager &amp; Scrum Master</strong><small data-b="t">Jeeva AI &middot; Pune, India (HQ San Francisco)</small></summary><ul><li data-b="t">Owned product for a B2B SaaS agentic AI platform serving 10,000+ paid users across 10+ stakeholder teams.</li><li data-b="t">Identified the opportunity for new AI capability, made the case to the CEO, and took an AI notetaker and AI inbox from requirement through build to launch.</li><li data-b="t">Ran product-led growth across onboarding, pricing, credits and referrals, using controlled A/B tests to decide what shipped.</li><li data-b="t">Scoped and delivered integrations across seven third-party platforms including Salesforce, HubSpot, Zoho, Airtable and Notion.</li><li data-b="t">Led a 10-person QA function alongside product ownership, after being promoted from QA Engineer in the first month.</li><li data-b="t">Operated SOC 2 change and access controls: production approval gates, change records, access reviews and release evidence.</li></ul></details>
       <details name="jobs"><summary><span data-b="t">Sep 2021 &ndash; Jul 2023</span><strong data-b="t">Software Engineer</strong><small data-b="t">Carelon Global Solutions &middot; Bengaluru, India</small></summary><ul><li>Designed and optimised high-volume data pipelines in SQL, Python and cloud-native services, improving end-to-end processing performance by around 40%.</li><li>Owned ETL frameworks and validation suites, automating data quality checks for consistent outputs across environments.</li><li>Built T-SQL stored procedures, triggers and performance-tuned queries on SQL Server and Azure SQL Managed Instance.</li><li>Worked with business stakeholders to define KPIs and deliver Tableau dashboards, with data flow diagrams and runbooks behind them.</li></ul></details>
       <details name="jobs"><summary><span data-b="t">May 2019 &ndash; Jul 2021</span><strong data-b="t">Software Engineer</strong><small data-b="t">Dexter Offices &middot; Bengaluru, India</small></summary><ul><li>Led the move from manual to automated regression testing with Selenium and JavaScript, cutting regression cycles by around 40% across Chrome, Firefox, Edge and mobile.</li><li>Created test cases, checklists and documented workflows that improved coverage and cut turnaround time by around 30%.</li><li>Supported UAT across 500+ client deployments, working in Agile sprints and tracking defects through Jira and Confluence.</li></ul></details>
       </div>
@@ -274,6 +292,6 @@
 
 <canvas id="agents" aria-hidden="true"></canvas>
 <div class="hud" role="group" aria-label="Page builder"><span class="crew" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="say">Scanning the page…</span><progress max="1" value="0" aria-label="Page built"></progress><button id="tour" aria-pressed="false">Tour</button><button id="speed" aria-label="Build speed">1×</button><button data-restart aria-label="Build the page again"><svg class="ic"><use href="#i-redo"/></svg></button></div>
-<script src="app.js?v=1" onerror="document.documentElement.classList.remove('build')"></script> <!-- if it can't load, the page simply shows -->
+<script src="app.js?v=2" onerror="document.documentElement.classList.remove('build')"></script> <!-- if it can't load, the page simply shows -->
 </body>
 </html>
